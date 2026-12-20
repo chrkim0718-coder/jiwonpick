@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { readFileSync, readdirSync } from 'node:fs'
 import { test } from 'node:test'
-import { bulkMissions, completionCount, isDate, kstNow, missionWindow, openBatch, parseCatalog, readCompletion, recordCompletion, snapshotStatus, summarize} from '../src/lib/apptech/model.ts'
+import { bulkMissions, completionCount, isDate, kstNow, missionWindow, openBatch, parseArchive, parseCatalog, readCompletion, recordCompletion, snapshotStatus, summarize} from '../src/lib/apptech/model.ts'
 
 const fresh = () => JSON.parse(readFileSync(new URL('./fixtures/apptech-2026-12-10.json', import.meta.url), 'utf-8'))
 const data = parseCatalog(fresh())
@@ -73,4 +73,34 @@ test('bulk is restricted to open, eligible, unfinished items; stop on first popu
   const allUrls=[]
   assert.deepEqual(openBatch(ready,url=>{allUrls.push(url); return {opener:{}}}),{launched:ready.map(m=>m.id),remaining:0})
   assert.deepEqual(allUrls,ready.map(m=>m.url))
+})
+test('daily archive keeps one validated snapshot per date and always matches the latest catalog', () => {
+  const root = new URL('../src/lib/apptech/', import.meta.url)
+  const historyDir = new URL('history/', root)
+  const latestRaw = JSON.parse(readFileSync(new URL('catalog.json', root), 'utf-8'))
+  const indexRaw = JSON.parse(readFileSync(new URL('index.json', historyDir), 'utf-8'))
+  const files = {}
+  for (const name of readdirSync(historyDir)) {
+    if (/^\d{4}-\d{2}-\d{2}\.json$/.test(name)) files[name.slice(0, 10)] = JSON.parse(readFileSync(new URL(name, historyDir), 'utf-8'))
+  }
+  const archive = parseArchive(latestRaw, indexRaw, files)
+  assert.equal(archive.dates[0], latestRaw.date)
+  assert.deepEqual([...archive.dates].sort(), Object.keys(files).sort())
+  for (const date of ['2026-12-10', '2026-12-11', '2026-12-12', '2026-12-13', '2026-12-21']) assert.ok(archive.dates.includes(date))
+  for (const date of archive.dates) {
+    assert.equal(archive.byDate[date].date, date)
+    assert.equal(parseCatalog(files[date]).date, date)
+  }
+  assert.throws(() => parseArchive(latestRaw, {...indexRaw, dates: [...indexRaw.dates].reverse()}, files), /newest first/)
+  assert.throws(() => parseArchive(latestRaw, {...indexRaw, dates: [...indexRaw.dates, indexRaw.dates[0]]}, files), /Duplicate archive date/)
+  const missing = {...files}; delete missing[archive.dates.at(-1)]
+  assert.throws(() => parseArchive(latestRaw, indexRaw, missing), /do not match the index/)
+  const orphan = {...files, '2026-12-04': files[archive.dates.at(-1)]}
+  assert.throws(() => parseArchive(latestRaw, indexRaw, orphan), /do not match the index/)
+  const edited = {...files, [archive.dates[0]]: {...archive.byDate[archive.dates[0]], updatedAt: '2026-12-20T23:28:06Z'}}
+  assert.throws(() => parseArchive(latestRaw, indexRaw, edited), /differs/)
+  const old = archive.dates.at(-1)
+  assert.throws(() => parseArchive(files[old], indexRaw, files), /Latest archive date/)
+  const mismatched = {...files, [old]: {...files[old], date: archive.dates[1]}}
+  assert.throws(() => parseArchive(latestRaw, indexRaw, mismatched), /date mismatch/)
 })

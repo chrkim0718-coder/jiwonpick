@@ -108,6 +108,29 @@ export function parseCatalog(raw: unknown): Catalog {
   }
   return raw as Catalog
 }
+// Daily archive: catalog.json stays the latest snapshot; history/YYYY-MM-DD.json keeps each past day.
+export function parseArchive(latestRaw: unknown, indexRaw: unknown, files: Record<string, unknown>) {
+  const latest = parseCatalog(latestRaw)
+  const index = object(indexRaw)
+  exactKeys(index, ['version', 'dates'])
+  if (index.version !== 1 || !Array.isArray(index.dates) || !index.dates.length) throw Error('Unsupported archive index')
+  const rawDates = index.dates as unknown[]
+  if (!rawDates.every(isDate)) throw Error('Invalid archive date')
+  if (new Set(rawDates).size !== rawDates.length) throw Error('Duplicate archive date')
+  if (rawDates.some((d, i) => i > 0 && (rawDates[i - 1] as string) <= (d as string))) throw Error('Archive dates must be newest first')
+  const dates = rawDates as string[]
+  if (dates[0] !== latest.date) throw Error('Latest archive date must match the current catalog')
+  const keys = Object.keys(files)
+  if (keys.length !== dates.length || keys.some(k => !dates.includes(k))) throw Error('Archive files do not match the index')
+  const byDate: Record<string, Catalog> = {}
+  for (const date of dates) {
+    const snapshot = parseCatalog(files[date])
+    if (snapshot.date !== date) throw Error('Archive snapshot date mismatch')
+    byDate[date] = snapshot
+  }
+  if (JSON.stringify(byDate[latest.date]) !== JSON.stringify(latest)) throw Error('Latest archive snapshot differs from catalog.json')
+  return { latest, dates, byDate }
+}
 // Applying the KST offset before formatting guarantees a 00:00–23:59 time for KST midnight.
 export function kstNow(now = new Date()) {
   const iso = new Date(now.getTime()+9*3600_000).toISOString()

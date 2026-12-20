@@ -1,0 +1,422 @@
+{
+  "version": 1,
+  "date": "2026-12-10",
+  "timezone": "Asia/Seoul",
+  "sources": [
+    {
+      "name": "이토랜드 핫딜",
+      "url": "https://etoland.co.kr/b/hotdeal/article/9647501"
+    },
+    {
+      "name": "다모앙 알뜰구매",
+      "url": "https://damoang.net/economy/84143"
+    }
+  ],
+  "missions": [
+    {
+      "id": "npay-20261210-base-01",
+      "title": "뉴트리원",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121002_2612_1034",
+      "group": "base",
+      "pointsMax": 15,
+      "eventId": "cr_2026121002_2612_1034",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-02",
+      "title": "덴프스",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121003_2612_1034",
+      "group": "base",
+      "pointsMax": 15,
+      "eventId": "cr_2026121003_2612_1034",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-03",
+      "title": "센트룸",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121004_2612_1726",
+      "group": "base",
+      "pointsMax": 15,
+      "eventId": "cr_2026121004_2612_1726",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-04",
+      "title": "드시모네",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121005_2612_1037",
+      "group": "base",
+      "pointsMax": 15,
+      "eventId": "cr_2026121005_2612_1037",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-05",
+      "title": "지누스",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121006_2612_1038",
+      "group": "base",
+      "pointsMax": 15,
+      "eventId": "cr_2026121006_2612_1038",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-06",
+      "title": "CJ제일제당",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121007_2612_1435",
+      "group": "base",
+      "pointsMax": 15,
+      "eventId": "cr_2026121007_2612_1435",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-07",
+      "title": "리드볼트",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121008_2612_1721",
+      "group": "base",
+      "pointsMax": 15,
+      "eventId": "cr_2026121008_2612_1721",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-08",
+      "title": "정관장",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121009_2612_1715",
+      "group": "base",
+      "pointsMax": 15,
+      "eventId": "cr_2026121009_2612_1715",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-09",
+      "title": "메디큐브",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121010_2612_1124",
+      "group": "base",
+      "pointsMax": 15,
+      "eventId": "cr_2026121010_2612_1124",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-10",
+      "title": "종근당건강",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121011_2612_1751",
+      "group": "base",
+      "pointsMax": 15,
+      "eventId": "cr_2026121011_2612_1751",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-11",
+      "title": "네스프레소",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121012_2612_1844",
+      "group": "base",
+      "pointsMax": 15,
+      "eventId": "cr_2026121012_2612_1844",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-12",
+      "title": "입생로랑 뷰티",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121013_2612_1231",
+      "group": "base",
+      "pointsMax": 15,
+      "eventId": "cr_2026121013_2612_1231",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-13",
+      "title": "폴라로이스 스토어",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121014_2612_1041",
+      "group": "base",
+      "pointsMax": 15,
+      "eventId": "cr_2026121014_2612_1041",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-14",
+      "title": "종근당",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121015_2612_1237",
+      "group": "base",
+      "pointsMax": 15,
+      "eventId": "cr_2026121015_2612_1237",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-15",
+      "title": "Windows 11",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026121016_2612_1245",
+      "group": "base",
+      "pointsMax": 15,
+      "eventId": "cr_2026121016_2612_1245",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-16",
+      "title": "드시모네 10P",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261210_1603",
+      "group": "base",
+      "pointsMax": 10,
+      "eventId": "cr_pointdraw_261210_1603",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-17",
+      "title": "드시모네 5P ①",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261210_1605",
+      "group": "base",
+      "pointsMax": 5,
+      "eventId": "cr_pointdraw_261210_1605",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-18",
+      "title": "드시모네 5P ②",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_pointdraw_261210_1655",
+      "group": "base",
+      "pointsMax": 5,
+      "eventId": "cr_pointdraw_261210_1655",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-19",
+      "title": "네이버예약",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026112401_2612_1210",
+      "group": "base",
+      "pointsMax": 5,
+      "eventId": "cr_2026112401_2612_1210",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "earlier-event"
+    },
+    {
+      "id": "npay-20261210-base-20",
+      "title": "Npay 혜택",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261210",
+      "group": "base",
+      "pointsMax": 1,
+      "eventId": "pointdraw_benefit_261210",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-21",
+      "title": "SK에너지",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_skoil_261210",
+      "group": "base",
+      "pointsMax": 1,
+      "eventId": "pointdraw_skoil_261210",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-22",
+      "title": "Npay 신용점수",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_score2_261210",
+      "group": "base",
+      "pointsMax": 1,
+      "eventId": "pointdraw_score2_261210",
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "daily-click"
+    },
+    {
+      "id": "npay-20261210-base-23",
+      "title": "매일유업",
+      "url": "https://ofw.adison.co/u/naverpay/ads/997882",
+      "group": "base",
+      "pointsMax": 1,
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "additional-ad"
+    },
+    {
+      "id": "npay-20261210-base-24",
+      "title": "사세",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1057680",
+      "group": "base",
+      "pointsMax": 1,
+      "note": "버튼과 적립 가능 여부는 미션 화면에서 직접 확인하세요.",
+      "category": "additional-ad"
+    },
+    {
+      "id": "npay-20261210-times-01",
+      "title": "08시 · 모두투어",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1287751",
+      "group": "times",
+      "pointsMax": 12,
+      "opensAt": "08:00",
+      "note": "오전 8시 이후 목록을 보고 해당 미션을 선택하세요.",
+      "category": "timed"
+    },
+    {
+      "id": "npay-20261210-times-02",
+      "title": "10시 · 즉시적립 안내",
+      "url": "https://ofw.adison.co/u/naverpay/ads/67823",
+      "group": "times",
+      "pointsMax": 1,
+      "opensAt": "10:00",
+      "note": "오전 10시에 새 목록이 표시될 수 있어요.",
+      "category": "timed"
+    },
+    {
+      "id": "npay-20261210-times-03",
+      "title": "14시 · 브랜드뽑기",
+      "url": "https://campaign2.naver.com/npay/branddraw/?from=pointtab",
+      "group": "times",
+      "pointsMax": 10,
+      "opensAt": "14:00",
+      "note": "브랜드뽑기 결과 화면에서 참여 버튼을 확인하세요. 구매 보상은 계산에 넣지 않았어요.",
+      "category": "timed"
+    },
+    {
+      "id": "npay-20261210-times-04",
+      "title": "17시 · 파파존스",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1274912",
+      "group": "times",
+      "pointsMax": 12,
+      "opensAt": "17:00",
+      "note": "오후 5시 이후 모바일에서 확인하세요.",
+      "category": "timed",
+      "platform": "mobile"
+    },
+    {
+      "id": "npay-20261210-day-01",
+      "title": "Npay 홈",
+      "url": "https://home.pay.naver.com/?from=main_pay_icon",
+      "group": "day",
+      "pointsMax": 3,
+      "note": "네이버페이 모바일 홈에 적립 버튼이 표시된 경우에만 참여할 수 있어요.",
+      "category": "daily-visit",
+      "platform": "mobile"
+    },
+    {
+      "id": "npay-20261210-day-02",
+      "title": "네이버 쇼핑라이브",
+      "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074",
+      "group": "day",
+      "pointsMax": 23,
+      "pointsOther": 21,
+      "note": "방송 미리 보기 1P씩. 두 출처가 보고한 건수는 21건과 23건으로 달라요.",
+      "category": "live"
+    },
+    {
+      "id": "npay-20261210-day-03",
+      "title": "네이버 마이카",
+      "url": "https://mycar.naver.com/?from=push1",
+      "group": "day",
+      "pointsMax": 12,
+      "note": "내 계정에 적립 배너가 있는 경우에만 참여할 수 있어요.",
+      "category": "daily-visit"
+    },
+    {
+      "id": "npay-20261210-day-04",
+      "title": "종근당 모바일",
+      "url": "https://ofw.adison.co/u/naverpay/ads/1154893",
+      "group": "day",
+      "pointsMax": 12,
+      "note": "목록의 종근당 15P와는 다른 모바일 미션이에요.",
+      "category": "daily-visit",
+      "platform": "mobile"
+    },
+    {
+      "id": "npay-20261210-day-05",
+      "title": "네이버 운세",
+      "url": "https://ofw.adison.co/u/naverpay/ads/730013",
+      "group": "day",
+      "pointsMax": 1,
+      "note": "네이버페이 화면에 오늘 미션이 남아 있는지 확인하세요.",
+      "category": "daily-visit"
+    },
+    {
+      "id": "npay-pension",
+      "title": "주간 · 연금 혜택",
+      "url": "https://point.pay.naver.com/mission-detail?dataType=module&rank=7&pageKey=pensionmission&rankType=RANDOM_DAILY&sortCompletedAdToLast=false&mssCode=pensionmission",
+      "group": "repeat",
+      "pointsMax": 20,
+      "cycle": "weekly",
+      "note": "미래에셋자산운용·삼성자산운용 연금 미션이 대상이에요. 마지막 적립 후 7일 주기이며, 실제 대상 여부는 네이버페이에서 확인하세요.",
+      "category": "weekly"
+    },
+    {
+      "id": "npay-payment-home",
+      "title": "월간 · 결제홈 방문",
+      "url": "https://new-m.pay.naver.com/historybenefit/home",
+      "group": "repeat",
+      "pointsMax": 10,
+      "cycle": "monthly",
+      "note": "결제홈에 미션이 보이면 안내에 따라 참여하세요. 1회 10P, 월 5회까지. 오늘 합계에는 1회만 반영해요.",
+      "category": "monthly"
+    },
+    {
+      "id": "npay-20261210-unpriced-01",
+      "title": "보험 방문",
+      "url": "https://insurance.pay.naver.com/?inflow=point_category",
+      "group": "unpriced",
+      "pointsMax": null,
+      "note": "계정에 방문 미션이 표시된 경우에만 참여하세요.",
+      "category": "random"
+    },
+    {
+      "id": "npay-20261210-unpriced-02",
+      "title": "즉시적립 N클릭",
+      "url": "https://point.pay.naver.com/pc/main?category=quickreward",
+      "group": "unpriced",
+      "pointsMax": null,
+      "note": "내 계정에 표시된 즉시적립 보상을 확인하세요.",
+      "category": "random"
+    },
+    {
+      "id": "npay-20261210-unpriced-03",
+      "title": "마이펫",
+      "url": "https://new-m.pay.naver.com/public/sharing/paypet",
+      "group": "unpriced",
+      "pointsMax": null,
+      "note": "정해진 보상액이 확인되지 않았어요.",
+      "category": "random"
+    },
+    {
+      "id": "npay-20261210-unpriced-04",
+      "title": "랜덤 퀴즈",
+      "url": "https://point.pay.naver.com/mission-detail?rank=6&mssCode=promotion&promoCode=quiz_s",
+      "group": "unpriced",
+      "pointsMax": null,
+      "note": "출처 확인 당시 퀴즈는 표시되지 않았어요.",
+      "category": "random",
+      "inactive": true
+    },
+    {
+      "id": "npay-20261210-unpriced-05",
+      "title": "즉시적립 보조 경로 ①",
+      "url": "https://point.pay.naver.com/pc/mission-detail?dataType=category&rank=16&pageKey=quickreward",
+      "group": "unpriced",
+      "pointsMax": null,
+      "alternateFor": "npay-20261210-unpriced-02",
+      "note": "기본 즉시적립 메뉴가 열리지 않을 때 쓰는 대체 주소예요.",
+      "category": "alternate"
+    },
+    {
+      "id": "npay-20261210-unpriced-06",
+      "title": "즉시적립 보조 경로 ②",
+      "url": "https://point.pay.naver.com/pc/mission-detail?dataType=category&rank=18&pageKey=quickreward",
+      "group": "unpriced",
+      "pointsMax": null,
+      "alternateFor": "npay-20261210-unpriced-02",
+      "note": "기본 즉시적립 메뉴가 열리지 않을 때 쓰는 대체 주소예요.",
+      "category": "alternate"
+    }
+  ],
+  "updatedAt": "2026-12-09T22:52:00Z"
+}
