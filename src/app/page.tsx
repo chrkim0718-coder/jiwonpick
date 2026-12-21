@@ -22,6 +22,7 @@ import { LatestPrograms, LatestProgramsSkeleton } from '@/components/LatestProgr
 import { FloatingIcons } from '@/components/FloatingIcons'
 import { HomeKeywordChips } from '@/components/HomeKeywordChips'
 import { SituationFeedWidget } from '@/components/SituationFeedWidget'
+import { CoupangBanner } from '@/components/CoupangBanner'
 import { AppTechSummary } from '@/components/AppTechBoard'
 import { catalog as appTechCatalog } from '@/lib/apptech/catalog'
 
@@ -58,6 +59,9 @@ export default function HomePage() {
       <Header />
 
       <main className="relative z-10 flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 pt-10 sm:pt-14 pb-12">
+        {/* Coupang Partners Widget (above the fold) */}
+        <CoupangBanner className="mb-8 sm:mb-10" />
+
         {/* Hero + Search + Situation Chat Feed */}
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-14">
           <div className="lg:col-span-8 text-center lg:text-left">
