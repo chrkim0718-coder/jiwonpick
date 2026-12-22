@@ -1,24 +1,24 @@
 {
   "version": 1,
   "timezone": "Asia/Seoul",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "sources": [
     {
       "name": "이토랜드 핫딜",
-      "url": "https://etoland.co.kr/b/hotdeal/article/9678598"
+      "url": "https://etoland.co.kr/b/hotdeal/article/9681141"
     },
     {
       "name": "다모앙 알뜰구매",
-      "url": "https://damoang.net/economy/84686"
+      "url": "https://damoang.net/economy/84735"
     }
   ],
-  "updatedAt": "2026-12-21T22:13:04Z",
+  "updatedAt": "2026-12-22T22:07:00Z",
   "missions": [
     {
-      "id": "npay-20261222-base-01",
+      "id": "npay-20261223-base-01",
       "title": "Npay 혜택",
-      "eventId": "pointdraw_benefit_261222",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261222",
+      "eventId": "pointdraw_benefit_261223",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261223",
       "group": "base",
       "category": "daily-click",
       "pointsMax": 1,
@@ -29,10 +29,10 @@
       ]
     },
     {
-      "id": "npay-20261222-base-02",
-      "title": "Npay 주택담보대출",
-      "eventId": "pointdraw_loan_house_261222",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_loan_house_261222",
+      "id": "npay-20261223-base-02",
+      "title": "Npay 보험 상담",
+      "eventId": "pointdraw_advice_261223",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_advice_261223",
       "group": "base",
       "category": "daily-click",
       "pointsMax": 1,
@@ -43,10 +43,10 @@
       ]
     },
     {
-      "id": "npay-20261222-base-03",
-      "title": "Npay 해외QR결제 일본",
-      "eventId": "pointdraw_global_japan_261222",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_global_japan_261222",
+      "id": "npay-20261223-base-03",
+      "title": "Npay 머니카드 Y",
+      "eventId": "pointdraw_moneycardY_261223",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_moneycardY_261223",
       "group": "base",
       "category": "daily-click",
       "pointsMax": 1,
@@ -57,21 +57,7 @@
       ]
     },
     {
-      "id": "npay-20261222-base-04",
-      "title": "네이버 캘린더",
-      "eventId": "cr_2026120107_2612_1222",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120107_2612_1222",
-      "group": "base",
-      "category": "earlier-event",
-      "pointsMax": 5,
-      "note": "이전에 공개된 이벤트예요. 이미 받았거나 종료된 경우 다시 받을 수 없어요.",
-      "sourceRefs": [
-        0,
-        1
-      ]
-    },
-    {
-      "id": "npay-20261222-times-01",
+      "id": "npay-20261223-times-01",
       "title": "08시 · 모두투어",
       "url": "https://ofw.adison.co/u/naverpay/ads/1287751",
       "group": "times",
@@ -85,22 +71,7 @@
       ]
     },
     {
-      "id": "npay-20261222-times-02",
-      "title": "08시 · 제주항공",
-      "url": "https://ofw.adison.co/u/naverpay/ads/889076",
-      "group": "times",
-      "pointsMax": 12,
-      "opensAt": "08:00",
-      "note": "오전 8시부터 모바일에서 열리는 미션이에요. 계정에 남은 미션을 확인하세요.",
-      "category": "timed",
-      "platform": "mobile",
-      "sourceRefs": [
-        0,
-        1
-      ]
-    },
-    {
-      "id": "npay-20261222-times-03",
+      "id": "npay-20261223-times-02",
       "title": "10시 · 즉시적립 안내",
       "url": "https://ofw.adison.co/u/naverpay/ads/67823",
       "group": "times",
@@ -113,7 +84,7 @@
       ]
     },
     {
-      "id": "npay-20261222-times-04",
+      "id": "npay-20261223-times-03",
       "title": "14시 · 브랜드뽑기",
       "url": "https://campaign2.naver.com/npay/branddraw/?from=pointtab",
       "group": "times",
@@ -126,7 +97,7 @@
       ]
     },
     {
-      "id": "npay-20261222-day-01",
+      "id": "npay-20261223-day-01",
       "title": "Npay 홈",
       "url": "https://home.pay.naver.com/?from=main_pay_icon",
       "group": "day",
@@ -140,7 +111,7 @@
       ]
     },
     {
-      "id": "npay-20261222-day-02",
+      "id": "npay-20261223-day-02",
       "title": "네이버 운세",
       "url": "https://ofw.adison.co/u/naverpay/ads/730013",
       "group": "day",
@@ -153,7 +124,7 @@
       ]
     },
     {
-      "id": "npay-20261222-day-03",
+      "id": "npay-20261223-day-03",
       "title": "SK Telecom T 로밍",
       "url": "https://ofw.adison.co/u/naverpay/ads/1284617",
       "group": "day",
@@ -165,7 +136,7 @@
       ]
     },
     {
-      "id": "npay-20261222-day-04",
+      "id": "npay-20261223-day-04",
       "title": "네이버 마이카",
       "url": "https://mycar.naver.com/?from=push1",
       "group": "day",
@@ -205,7 +176,7 @@
       ]
     },
     {
-      "id": "npay-20261222-unpriced-01",
+      "id": "npay-20261223-unpriced-01",
       "title": "보험 방문",
       "url": "https://insurance.pay.naver.com/?inflow=point_category",
       "group": "unpriced",
@@ -218,7 +189,7 @@
       ]
     },
     {
-      "id": "npay-20261222-unpriced-02",
+      "id": "npay-20261223-unpriced-02",
       "title": "즉시적립 N클릭",
       "url": "https://point.pay.naver.com/pc/main?category=quickreward",
       "group": "unpriced",
@@ -230,7 +201,7 @@
       ]
     },
     {
-      "id": "npay-20261222-unpriced-03",
+      "id": "npay-20261223-unpriced-03",
       "title": "마이펫",
       "url": "https://new-m.pay.naver.com/public/sharing/paypet",
       "group": "unpriced",
@@ -242,7 +213,7 @@
       ]
     },
     {
-      "id": "npay-20261222-unpriced-04",
+      "id": "npay-20261223-unpriced-04",
       "title": "랜덤 퀴즈",
       "url": "https://point.pay.naver.com/mission-detail?rank=6&mssCode=promotion&promoCode=quiz_s",
       "group": "unpriced",
@@ -255,12 +226,12 @@
       ]
     },
     {
-      "id": "npay-20261222-unpriced-05",
+      "id": "npay-20261223-unpriced-05",
       "title": "즉시적립 보조 경로 ①",
       "url": "https://point.pay.naver.com/pc/mission-detail?dataType=category&rank=16&pageKey=quickreward",
       "group": "unpriced",
       "pointsMax": null,
-      "alternateFor": "npay-20261222-unpriced-02",
+      "alternateFor": "npay-20261223-unpriced-02",
       "note": "기본 즉시적립 메뉴가 열리지 않을 때 쓰는 대체 주소예요.",
       "category": "alternate",
       "sourceRefs": [
@@ -268,12 +239,12 @@
       ]
     },
     {
-      "id": "npay-20261222-unpriced-06",
+      "id": "npay-20261223-unpriced-06",
       "title": "즉시적립 보조 경로 ②",
       "url": "https://point.pay.naver.com/pc/mission-detail?dataType=category&rank=18&pageKey=quickreward",
       "group": "unpriced",
       "pointsMax": null,
-      "alternateFor": "npay-20261222-unpriced-02",
+      "alternateFor": "npay-20261223-unpriced-02",
       "note": "기본 즉시적립 메뉴가 열리지 않을 때 쓰는 대체 주소예요.",
       "category": "alternate",
       "sourceRefs": [
@@ -281,12 +252,12 @@
       ]
     },
     {
-      "id": "npay-20261222-unpriced-07",
+      "id": "npay-20261223-unpriced-07",
       "title": "네이버 쇼핑라이브",
       "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074",
       "group": "unpriced",
       "pointsMax": null,
-      "note": "공개 제보 기준 예고편 1P 미션이 24건으로 보고됐지만 시간에 따라 달라질 수 있어 합계에서 제외했어요.",
+      "note": "공개 제보 기준 예고편 1P 미션이 9건으로 보고됐지만 시간에 따라 달라질 수 있어 합계에서 제외했어요.",
       "category": "random",
       "sourceRefs": [
         0,
