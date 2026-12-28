@@ -5,7 +5,7 @@ import { useRouter, useSearchParams } from 'next/navigation'
 import { ArrowRight, CalendarClock, CalendarDays, Check, ChevronLeft, ChevronRight, ExternalLink, History, Info, MousePointer2, Search, Sparkles } from 'lucide-react'
 import { useEffect, useMemo, useState, useSyncExternalStore } from 'react'
 import {
-  GROUPS, bulkMissions, capacity, completionCount, deviceAllowed, isDate, kstNow, missionWindow, openBatch,
+  GROUPS, bulkMissions, capacity, completionCount, deviceAllowed, isDate, kstNow, lowerBasis, missionWindow, openBatch,
   readCompletion, recordCompletion, snapshotStatus, summarize,
   type Catalog, type Category, type Completion, type Group, type Mission, type SnapshotStatus,
 } from '@/lib/apptech/model'
@@ -175,6 +175,7 @@ function AppTechDailyBoard({catalog,isArchive}: {catalog: Catalog; isArchive: bo
   const viewDate = isArchive ? catalog.date : date
   const progress = useMemo(() => memoryOnly ?? readCompletion(saved,date),[date,memoryOnly,saved])
   const {byGroup,upper,lower,links} = summarize(catalog)
+  const lowerBasisText = lowerBasis(catalog).map(b => `${categories[b.category]} ${b.points.join('·')}건`).join(', ')
   const matches = useMemo(() => catalog.missions.filter(m => {
     const matched = normalize(m.title+' '+groups[m.group]).includes(normalize(query))
     return (filter==='all' || filter===m.group) && matched && (!hideDone || completionCount(m,progress,viewDate) < capacity(m))
@@ -218,7 +219,7 @@ function AppTechDailyBoard({catalog,isArchive}: {catalog: Catalog; isArchive: bo
       <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-4">
         {GROUPS.filter(g=>g!=='unpriced').map(g=><div key={g} className="rounded-xl border border-white bg-white/80 p-3"><div className="text-xs text-slate-600">{groups[g]}</div><div className="text-xl font-extrabold tabular-nums text-indigo-800">{g!=='base' && <small className="mr-1 text-xs font-semibold">최대</small>}{byGroup[g]}P</div></div>)}
       </div>
-      <p className="mt-3 text-sm font-semibold text-slate-800">조건을 모두 충족할 때 최대 {upper}P{lower!==upper ? ` (쇼핑라이브 21건 기준 ${lower}P)` : ''}</p>
+      <p className="mt-3 text-sm font-semibold text-slate-800">조건을 모두 충족할 때 최대 {upper}P{lower!==upper && lowerBasisText ? ` (${lowerBasisText} 기준 ${lower}P)` : ''}</p>
       <p className="mt-1 text-sm leading-relaxed text-slate-600">보장 금액이 아니에요. 계정, 기기, 선착순 종료 여부에 따라 달라져요. 랜덤 적립과 대체 링크는 합계에서 뺐어요.</p>
     </section>
     <section id="bulk" aria-labelledby="bulk-title" className="mt-5 scroll-mt-24 rounded-2xl border border-indigo-100 bg-white p-4 sm:p-5">

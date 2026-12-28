@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync, readdirSync } from 'node:fs'
 import { test } from 'node:test'
-import { bulkMissions, completionCount, isDate, kstNow, missionWindow, openBatch, parseArchive, parseCatalog, readCompletion, recordCompletion, snapshotStatus, summarize} from '../src/lib/apptech/model.ts'
+import { bulkMissions, completionCount, isDate, kstNow, lowerBasis, missionWindow, openBatch, parseArchive, parseCatalog, readCompletion, recordCompletion, snapshotStatus, summarize} from '../src/lib/apptech/model.ts'
 
 const fresh = () => JSON.parse(readFileSync(new URL('./fixtures/apptech-2026-12-10.json', import.meta.url), 'utf-8'))
 const data = parseCatalog(fresh())
@@ -103,4 +103,25 @@ test('daily archive keeps one validated snapshot per date and always matches the
   assert.throws(() => parseArchive(files[old], indexRaw, files), /Latest archive date/)
   const mismatched = {...files, [old]: {...files[old], date: archive.dates[1]}}
   assert.throws(() => parseArchive(latestRaw, indexRaw, mismatched), /date mismatch/)
+})
+test('lower bound basis follows each catalog\'s conditional points and stays empty when there is no variance', () => {
+  assert.deepEqual(lowerBasis(data), [{category:'live',points:[21]}])
+  assert.equal(summarize(data).lower, 369)
+  const root = new URL('../src/lib/apptech/', import.meta.url)
+  const load = url => parseCatalog(JSON.parse(readFileSync(url, 'utf-8')))
+  const dates = readdirSync(new URL('history/', root)).filter(name => /^\d{4}-\d{2}-\d{2}\.json$/.test(name)).map(name => name.slice(0, 10))
+  for (const date of dates) {
+    const snapshot = load(new URL(`history/${date}.json`, root))
+    const basis = lowerBasis(snapshot)
+    const other = snapshot.missions.filter(m => m.pointsOther !== undefined && m.pointsMax !== null)
+    assert.deepEqual(basis.flatMap(b => b.points), other.map(m => m.pointsOther))
+    const variance = other.reduce((sum, m) => sum + m.pointsMax - m.pointsOther, 0)
+    assert.equal(summarize(snapshot).lower, summarize(snapshot).upper - variance)
+    if (!other.length) { assert.deepEqual(basis, []); assert.equal(summarize(snapshot).lower, summarize(snapshot).upper) }
+  }
+  const latest = load(new URL('catalog.json', root))
+  assert.deepEqual(lowerBasis(latest), [{category:'live',points:[latest.missions.find(m => m.pointsOther !== undefined).pointsOther]}])
+  assert.equal(summarize(latest).upper - summarize(latest).lower, 3)
+  const multi = fresh(); multi.missions.find(m => m.category === 'daily-visit' && m.pointsMax > 1).pointsOther = 1
+  assert.deepEqual(lowerBasis(parseCatalog(multi)), [{category:'daily-visit',points:[1]},{category:'live',points:[21]}])
 })

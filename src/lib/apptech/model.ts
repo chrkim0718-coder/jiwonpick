@@ -156,6 +156,15 @@ export function summarize(catalog: Catalog) {
   const upper = Object.values(byGroup).reduce((a,b)=>a+b,0)
   return {byGroup, upper, lower:upper-variance, links:catalog.missions.length, events:catalog.missions.filter(m=>m.eventId).length}
 }
+// Missions whose payout may be lower (e.g. Shopping Live attendance) set the lower bound; group their other values by category.
+export function lowerBasis(catalog: Catalog) {
+  const byCategory = new Map<Category, number[]>()
+  for (const m of catalog.missions) {
+    if (m.pointsOther === undefined || m.pointsMax === null) continue
+    byCategory.set(m.category, [...(byCategory.get(m.category) ?? []), m.pointsOther])
+  }
+  return [...byCategory].map(([category, points]) => ({ category, points }))
+}
 const DAY = 86400_000
 const daysBetween = (a: string, b: string) => (Date.parse(b+'T00:00:00Z')-Date.parse(a+'T00:00:00Z'))/DAY
 export function completionCount(m: Mission, completion: Completion, today: string) {
