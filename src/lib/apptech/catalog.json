@@ -1,24 +1,38 @@
 {
   "version": 1,
   "timezone": "Asia/Seoul",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "sources": [
     {
       "name": "이토랜드 핫딜",
-      "url": "https://etoland.co.kr/b/hotdeal/article/9696767"
+      "url": "https://etoland.co.kr/b/hotdeal/article/9699048"
     },
     {
       "name": "다모앙 알뜰구매",
-      "url": "https://damoang.net/economy/84977"
+      "url": "https://damoang.net/economy/85026"
     }
   ],
-  "updatedAt": "2026-12-28T22:08:00Z",
+  "updatedAt": "2026-12-29T22:07:00Z",
   "missions": [
     {
-      "id": "npay-20261229-base-01",
-      "title": "Npay 혜택",
-      "eventId": "pointdraw_benefit_261229",
-      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261229",
+      "id": "npay-20261230-base-01",
+      "title": "LG생활건강 건강기능식품몰",
+      "eventId": "cr_2026123001_2612_1035",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026123001_2612_1035",
+      "group": "base",
+      "category": "daily-click",
+      "pointsMax": 15,
+      "note": "계정에 미션이 남아 있는 경우에만 받을 수 있어요.",
+      "sourceRefs": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "npay-20261230-base-02",
+      "title": "Npay 결제혜택 연말 럭키드로우",
+      "eventId": "pointdraw_seasonal_261230",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_seasonal_261230",
       "group": "base",
       "category": "daily-click",
       "pointsMax": 1,
@@ -29,11 +43,12 @@
       ]
     },
     {
-      "id": "npay-20261229-base-02",
-      "title": "제거죠스",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1313814",
+      "id": "npay-20261230-base-03",
+      "title": "Npay 혜택",
+      "eventId": "pointdraw_benefit_261230",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261230",
       "group": "base",
-      "category": "additional-ad",
+      "category": "daily-click",
       "pointsMax": 1,
       "note": "계정에 미션이 남아 있는 경우에만 받을 수 있어요.",
       "sourceRefs": [
@@ -42,11 +57,12 @@
       ]
     },
     {
-      "id": "npay-20261229-base-03",
-      "title": "뉴트리원",
-      "url": "https://ofw.adison.co/u/naverpay/ads/1044636",
+      "id": "npay-20261230-base-04",
+      "title": "Npay 보험 상담",
+      "eventId": "pointdraw_advice_261230",
+      "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_advice_261230",
       "group": "base",
-      "category": "additional-ad",
+      "category": "daily-click",
       "pointsMax": 1,
       "note": "계정에 미션이 남아 있는 경우에만 받을 수 있어요.",
       "sourceRefs": [
@@ -55,7 +71,7 @@
       ]
     },
     {
-      "id": "npay-20261229-times-01",
+      "id": "npay-20261230-times-01",
       "title": "10시 · 즉시적립 안내",
       "url": "https://ofw.adison.co/u/naverpay/ads/67823",
       "group": "times",
@@ -68,7 +84,7 @@
       ]
     },
     {
-      "id": "npay-20261229-times-02",
+      "id": "npay-20261230-times-02",
       "title": "14시 · 브랜드뽑기",
       "url": "https://campaign2.naver.com/npay/branddraw/?from=pointtab",
       "group": "times",
@@ -81,7 +97,7 @@
       ]
     },
     {
-      "id": "npay-20261229-day-01",
+      "id": "npay-20261230-day-01",
       "title": "Npay 홈",
       "url": "https://home.pay.naver.com/?from=main_pay_icon",
       "group": "day",
@@ -95,21 +111,20 @@
       ]
     },
     {
-      "id": "npay-20261229-day-02",
+      "id": "npay-20261230-day-02",
       "title": "네이버 쇼핑라이브",
       "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074",
       "group": "day",
       "category": "live",
-      "pointsMax": 9,
-      "pointsOther": 6,
-      "note": "방송 예고 1건당 1P. 이토랜드 제보는 9원, 다모앙 제보는 6건으로 다르게 보고했어요. 현재 노출 건수를 확인하세요.",
+      "pointsMax": 11,
+      "note": "방송 예고·미리 보기 1건당 1P예요. 두 출처 모두 11건(11원)으로 보고했어요. 시간에 따라 노출 건수가 달라질 수 있으니 현재 건수를 확인하세요.",
       "sourceRefs": [
         0,
         1
       ]
     },
     {
-      "id": "npay-20261229-day-03",
+      "id": "npay-20261230-day-03",
       "title": "SK Telecom T 로밍",
       "url": "https://ofw.adison.co/u/naverpay/ads/1284617",
       "group": "day",
@@ -121,7 +136,7 @@
       ]
     },
     {
-      "id": "npay-20261229-day-04",
+      "id": "npay-20261230-day-04",
       "title": "네이버 마이카",
       "url": "https://mycar.naver.com/?from=push1",
       "group": "day",
@@ -134,7 +149,7 @@
       ]
     },
     {
-      "id": "npay-20261229-day-05",
+      "id": "npay-20261230-day-05",
       "title": "네이버 운세",
       "url": "https://ofw.adison.co/u/naverpay/ads/730013",
       "group": "day",
@@ -174,7 +189,7 @@
       ]
     },
     {
-      "id": "npay-20261229-unpriced-01",
+      "id": "npay-20261230-unpriced-01",
       "title": "보험 방문",
       "url": "https://insurance.pay.naver.com/?inflow=point_category",
       "group": "unpriced",
@@ -187,7 +202,7 @@
       ]
     },
     {
-      "id": "npay-20261229-unpriced-02",
+      "id": "npay-20261230-unpriced-02",
       "title": "즉시적립 N클릭",
       "url": "https://point.pay.naver.com/pc/main?category=quickreward",
       "group": "unpriced",
@@ -200,7 +215,7 @@
       ]
     },
     {
-      "id": "npay-20261229-unpriced-03",
+      "id": "npay-20261230-unpriced-03",
       "title": "마이펫",
       "url": "https://new-m.pay.naver.com/public/sharing/paypet",
       "group": "unpriced",
@@ -212,7 +227,7 @@
       ]
     },
     {
-      "id": "npay-20261229-unpriced-04",
+      "id": "npay-20261230-unpriced-04",
       "title": "랜덤 퀴즈",
       "url": "https://point.pay.naver.com/mission-detail?rank=6&mssCode=promotion&promoCode=quiz_s",
       "group": "unpriced",
@@ -225,13 +240,13 @@
       ]
     },
     {
-      "id": "npay-20261229-unpriced-05",
+      "id": "npay-20261230-unpriced-05",
       "title": "즉시적립 보조 경로",
       "url": "https://point.pay.naver.com/pc/mission-detail?dataType=category&rank=18&pageKey=quickreward",
       "group": "unpriced",
       "category": "alternate",
       "pointsMax": null,
-      "alternateFor": "npay-20261229-unpriced-02",
+      "alternateFor": "npay-20261230-unpriced-02",
       "note": "기본 즉시적립 메뉴가 열리지 않을 때 쓰는 대체 주소예요.",
       "sourceRefs": [
         0

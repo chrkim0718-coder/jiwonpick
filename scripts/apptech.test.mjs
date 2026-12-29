@@ -120,8 +120,9 @@ test('lower bound basis follows each catalog\'s conditional points and stays emp
     if (!other.length) { assert.deepEqual(basis, []); assert.equal(summarize(snapshot).lower, summarize(snapshot).upper) }
   }
   const latest = load(new URL('catalog.json', root))
-  assert.deepEqual(lowerBasis(latest), [{category:'live',points:[latest.missions.find(m => m.pointsOther !== undefined).pointsOther]}])
-  assert.equal(summarize(latest).upper - summarize(latest).lower, 3)
+  const latestOther = latest.missions.filter(m => m.pointsOther !== undefined && m.pointsMax !== null)
+  assert.deepEqual(lowerBasis(latest).flatMap(b => b.points), latestOther.map(m => m.pointsOther))
+  assert.equal(summarize(latest).upper - summarize(latest).lower, latestOther.reduce((sum, m) => sum + (m.pointsMax ?? 0) - (m.pointsOther ?? 0), 0))
   const multi = fresh(); multi.missions.find(m => m.category === 'daily-visit' && m.pointsMax > 1).pointsOther = 1
   assert.deepEqual(lowerBasis(parseCatalog(multi)), [{category:'daily-visit',points:[1]},{category:'live',points:[21]}])
 })
