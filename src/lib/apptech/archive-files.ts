@@ -15,8 +15,10 @@ import snapshot20261229 from './history/2026-12-29.json'
 import snapshot20261230 from './history/2026-12-30.json'
 import snapshot20261231 from './history/2026-12-31.json'
 import snapshot20270101 from './history/2027-01-01.json'
+import snapshot20270102 from './history/2027-01-02.json'
 
 export const archiveFiles: Record<string, unknown> = {
+  '2027-01-02': snapshot20270102,
   '2027-01-01': snapshot20270101,
   '2026-12-31': snapshot20261231,
   '2026-12-30': snapshot20261230,
